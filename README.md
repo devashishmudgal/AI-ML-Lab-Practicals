@@ -1,4 +1,4 @@
-# AI-ML-Experiments
+# # AI-ML-Lab-Practicals
 
 AI and ML practicals in Prolog and Python.
 
